@@ -54,7 +54,7 @@ My research interests include continual learning, ensemble architectures, concep
 
 ## Connect with Me
 
-- [LinkedIn]([https://www.linkedin.com/in/abuzar-quresh](https://www.linkedin.com/in/abuzar-qureshi/))
+- [LinkedIn](https://www.linkedin.com/in/abuzar-qureshi/)
 - [GitHub](https://github.com/abuzar-12)
 
 ---
