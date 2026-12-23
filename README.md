@@ -132,8 +132,8 @@ I am particularly interested in developing machine learning frameworks that can 
 
 - [LinkedIn](https://www.linkedin.com/in/abuzar-qureshi/)
 - [GitHub](https://github.com/abuzar-12)
-- Google Scholar: Add profile link
-- ORCID: Add profile link
+- [Google Scholar](https://scholar.google.com/citations?user=1mct46oAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0002-3123-6898)
 - Email: abuzarqureshi.1612@gmail.com
 
 ---
